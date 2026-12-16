@@ -11,4 +11,5 @@ Static one-page site for AUM Impact Solutions LLC (Mitchell Au): caregiver / com
 - [ ] Add the service area (cities / county)
 - [ ] Add real client testimonials, if any (with permission)
 - [ ] Contact form: it currently opens the visitor's email app. To receive submissions directly, connect a form service such as Formspree.
-- [ ] Optional: custom domain and a matching email address
+- [x] Domain: aumimpact.com (see `CNAME`). Point DNS at the host once it is chosen.
+- [ ] Optional: an email address on aumimpact.com, then swap it in for the Gmail address on the site
