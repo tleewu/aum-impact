@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AUM Impact Solutions</title>
+<meta name="claude:search" content="A one-page website for a senior care and transitions business, offering companion care, private skilled care, move management, home safety and housing placement. It opens with an illustrated house on green hills, then service cards, a three-step process, an about section, FAQs and a contact form. Navy and green, friendly and clear, like a small local home care agency site.">
+<meta name="description" content="AUM Impact Solutions: caregiver and companion care, private skilled care, move management, home safety and placement / housing help for seniors and their families.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a2b);--ink:light-dark(#1b2a41,#e8eef6);--soft:light-dark(#52627a,#a9b7c9);--navy:#24395c;--navyd:light-dark(#24395c,#16243a);--green:light-dark(#2f8a43,#5cc271);--greenbg:light-dark(#eaf5ec,#14281e);--line:light-dark(#dbe3ec,#2a3a52);--card:light-dark(#ffffff,#152338);--tint:light-dark(#f3f6fa,#122033)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0 0 .45em;font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,44px)}h3{font-size:21px;line-height:1.2}
+p{margin:0 0 1em}a{color:inherit}img,svg{max-width:100%}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font:inherit;font-weight:700}
+.btn.go{background:var(--green);color:#fff}.btn.ghost{border-color:currentColor}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.note{font-size:13px;color:var(--soft);margin-top:18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--navyd);color:#dfe8f3;font-size:14px;padding:8px max(5vw,16px)}
+.top .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:flex-end}
+.top a{text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+header .wrap{display:flex;align-items:center;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:19px;color:var(--ink)}
+.brand svg{width:54px;height:40px;flex:none}
+nav{margin-left:auto;display:flex;gap:22px;font-weight:600;font-size:16px}
+nav a{text-decoration:none;color:var(--soft)}nav a:hover{color:var(--ink)}
+header .btn{min-height:44px;padding:0 18px}
+@media(max-width:900px){nav{display:none}header .btn{margin-left:auto}}
+@media(max-width:420px){.brand span{font-size:16px}header .btn{padding:0 14px;font-size:15px}}
+</style>
+<div class="top"><div class="wrap">
+  <a href="tel:+17605937373">Call (760) 593-7373</a>
+  <a href="mailto:MitchellA.HomeHealthCare@gmail.com">MitchellA.HomeHealthCare@gmail.com</a>
+</div></div>
+<header><div class="wrap">
+  <a class="brand" href="#top" aria-label="AUM Impact Solutions home">
+    <svg viewBox="0 0 108 80" aria-hidden="true" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M8 72 Q34 46 60 52 L104 52" />
+      <path d="M2 74 H104"/>
+      <path d="M50 52 V30 L76 12 L102 30 V52"/>
+      <path d="M56 34 H72"/><rect x="58" y="38" width="7" height="6"/><rect x="68" y="38" width="7" height="6"/><rect x="78" y="38" width="7" height="6"/>
+      <path d="M18 64 V30" stroke="#c9a85c"/><path d="M18 18 C8 34 10 52 18 52 C26 52 28 34 18 18Z" fill="#e9d6a6" stroke="#c9a85c"/>
+      <path d="M34 56 V22" stroke="#3f8f86"/><path d="M34 10 C24 26 26 46 34 46 C42 46 44 26 34 10Z" fill="#cfe7e3" stroke="#3f8f86"/>
+    </svg>
+    <span>AUM Impact Solutions</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#services">Services</a><a href="#how">How it works</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="btn go" href="#contact">Get in touch</a>
+</div></header>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--tint),var(--bg));padding-top:clamp(32px,5vw,72px);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5.2vw,58px);color:var(--ink)}
+.hero .lede{font-size:19px;color:var(--soft);max-width:34em}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}
+.hero .ghost{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0 0 clamp(32px,5vw,64px);list-style:none}
+.chips li{background:var(--greenbg);color:var(--green);font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px}
+.art{align-self:end}.art svg{display:block;width:100%;height:auto}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.chips{margin-bottom:24px}}
+</style>
+<section class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Care, safety and moving help for older adults, all from one person you can call</h1>
+      <p class="lede">AUM Impact Solutions helps seniors stay safe and supported at home, and handles the hard parts when it's time for a change: finding the right place, planning the move and getting settled.</p>
+      <div class="acts">
+        <a class="btn go" href="tel:+17605937373">Call (760) 593-7373</a>
+        <a class="btn ghost" href="#services">See all services</a>
+      </div>
+      <ul class="chips" aria-label="Services">
+        <li>Companion care</li><li>Private skilled care</li><li>Move management</li><li>Home safety</li><li>Placement and housing</li>
+      </ul>
+    </div>
+    <div class="art">
+      <svg viewBox="0 0 640 460" role="img" aria-label="Illustration of a home on green hills with two trees">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe3f3"/><stop offset="1" stop-color="#f4f8fb"/></linearGradient>
+          <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#f5c96a"/></linearGradient>
+          <clipPath id="frame"><rect width="640" height="460" rx="28"/></clipPath>
+        </defs>
+        <g clip-path="url(#frame)">
+          <rect width="640" height="460" fill="url(#sky)"/>
+          <circle cx="120" cy="96" r="46" fill="#fff4cf"/><circle cx="120" cy="96" r="30" fill="#ffe08a"/>
+          <path d="M0 300 C120 250 220 262 330 280 C450 300 540 250 640 262 V460 H0Z" fill="#b9dcc0"/>
+          <path d="M0 340 C140 300 250 300 360 322 C470 344 560 318 640 326 V460 H0Z" fill="#6fb27c"/>
+          <!-- house -->
+          <ellipse cx="410" cy="352" rx="170" ry="16" fill="#3f7f4c" opacity=".55"/>
+          <path d="M268 346 V218 L410 132 L552 218 V346Z" fill="#ffffff"/>
+          <path d="M410 132 L552 218 V346 H482 V200Z" fill="#e6edf4"/>
+          <path d="M246 228 L410 122 L574 228" fill="none" stroke="#24395c" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M268 346 V226 M552 226 V346" stroke="#24395c" stroke-width="8"/>
+          <rect x="296" y="236" width="52" height="46" rx="4" fill="url(#win)" stroke="#24395c" stroke-width="6"/>
+          <rect x="384" y="236" width="52" height="46" rx="4" fill="url(#win)" stroke="#24395c" stroke-width="6"/>
+          <rect x="472" y="236" width="52" height="46" rx="4" fill="url(#win)" stroke="#24395c" stroke-width="6"/>
+          <rect x="386" y="296" width="48" height="50" rx="4" fill="#24395c"/><circle cx="424" cy="322" r="3" fill="#ffe08a"/>
+          <path d="M296 196 H520" stroke="#24395c" stroke-width="6" stroke-linecap="round"/>
+          <path d="M520 160 V112 H548 V178" fill="#c95b4a" stroke="#24395c" stroke-width="6" stroke-linejoin="round"/>
+          <!-- trees -->
+          <ellipse cx="150" cy="362" rx="50" ry="9" fill="#3f7f4c" opacity=".5"/>
+          <path d="M150 360 V250" stroke="#8a6a3a" stroke-width="10" stroke-linecap="round"/>
+          <path d="M150 150 C104 214 108 300 150 300 C192 300 196 214 150 150Z" fill="#e2c27a"/>
+          <path d="M150 150 C196 214 192 300 150 300Z" fill="#cfa95a"/>
+          <ellipse cx="226" cy="356" rx="42" ry="8" fill="#3f7f4c" opacity=".5"/>
+          <path d="M226 354 V230" stroke="#6d5330" stroke-width="10" stroke-linecap="round"/>
+          <path d="M226 112 C176 184 180 282 226 282 C272 282 276 184 226 112Z" fill="#4fa596"/>
+          <path d="M226 112 C276 184 272 282 226 282Z" fill="#3a8a7d"/>
+          <path d="M0 398 C160 372 320 380 470 394 C560 402 600 396 640 392 V460 H0Z" fill="#2f8a43"/>
+          <path d="M380 460 C392 420 410 400 410 346 H436 C436 400 452 420 470 460Z" fill="#e7dcc4"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<style>
+#services{background:var(--bg)}
+.head{max-width:40em;margin-bottom:clamp(24px,4vw,44px)}.head p{color:var(--soft);font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column}
+.svc .ic{width:56px;height:56px;border-radius:16px;background:var(--greenbg);display:grid;place-items:center;margin-bottom:18px}
+.svc .ic svg{width:32px;height:32px}
+.svc p{color:var(--soft)}
+.svc ul{margin:auto 0 0;padding:16px 0 0;border-top:1px solid var(--line);list-style:none;display:grid;gap:6px;font-size:16px}
+.svc li{padding-left:24px;position:relative}.svc li::before{content:"";position:absolute;left:2px;top:.45em;width:12px;height:7px;border-left:3px solid var(--green);border-bottom:3px solid var(--green);transform:rotate(-45deg)}
+.svc.more{background:var(--navyd);color:#fff;border-color:transparent;justify-content:center}
+.svc.more p{color:#cfdbea}.svc.more .btn{align-self:flex-start;margin-top:8px}
+</style>
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2>One call covers it all</h2>
+      <p>Families usually juggle a caregiver, a mover, a contractor and a placement service. Mitchell brings them together, so there's one plan and one person to call.</p>
+    </div>
+    <div class="grid" id="svcs"></div>
+    <p class="note">Draft service descriptions: confirm the details with Mitchell before launch.</p>
+  </div>
+</section>
+
+<style>
+#how{background:var(--tint)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;top:28px;left:8%;right:8%;height:3px;background:var(--line)}
+.step{position:relative;padding-top:76px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:58px;height:58px;border-radius:50%;background:var(--green);color:#fff;font-weight:800;font-size:24px;display:grid;place-items:center;box-shadow:0 0 0 8px var(--tint)}
+.step p{color:var(--soft)}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}.steps::before{display:none}.step{padding:0 0 0 80px;min-height:58px}}
+</style>
+<section class="band" id="how">
+  <div class="wrap">
+    <div class="head"><h2>How it works</h2><p>Every family's situation is different, so it starts with a conversation, not a package.</p></div>
+    <div class="steps">
+      <div class="step"><h3>Talk it through</h3><p>Call or send a note. Mitchell listens to what's going on and what worries you most.</p></div>
+      <div class="step"><h3>Visit and plan</h3><p>He meets your loved one at home, looks at safety and daily needs, and puts together a plan that fits.</p></div>
+      <div class="step"><h3>Ongoing support</h3><p>Care, the move or the home changes get done, and Mitchell stays your point of contact as needs change.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
+.photo{aspect-ratio:4/5;border-radius:28px;background:linear-gradient(160deg,var(--navy),#2f8a43);display:grid;place-items:center;color:#fff;text-align:center;padding:24px}
+.photo b{font-size:clamp(64px,9vw,110px);line-height:1;font-weight:800;opacity:.9}
+.photo small{display:block;font-size:14px;margin-top:10px;opacity:.85}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:22px;padding:0;list-style:none}
+.facts li{border-left:4px solid var(--green);padding:6px 0 6px 14px;font-weight:600}
+@media(max-width:760px){#about .wrap{grid-template-columns:minmax(0,1fr)}.photo{max-width:320px;aspect-ratio:1}}
+</style>
+<section class="band" id="about">
+  <div class="wrap">
+    <div class="photo" role="img" aria-label="Placeholder for Mitchell's photo"><div><b>MA</b><small>Mitchell's photo goes here</small></div></div>
+    <div>
+      <h2>Meet Mitchell Au</h2>
+      <p>Mitchell Au runs AUM Impact Solutions and works with each family himself. When you call, you talk to the person who will plan and coordinate your loved one's care, move or home changes.</p>
+      <p>His goal is simple: help older adults live safely and comfortably, and take the logistics off their families' plates.</p>
+      <ul class="facts">
+        <li>Your one point of contact</li><li>Care, safety and moves under one roof</li><li>Plans built around your family</li>
+      </ul>
+      <p class="note">Draft bio: replace with Mitchell's own story, background and any certifications.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+#faq{background:var(--tint)}
+#faq .wrap{max-width:860px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:12px}
+summary{cursor:pointer;list-style:none;padding:20px 56px 20px 22px;font-weight:700;font-size:18px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:26px;color:var(--green);font-weight:600}
+details[open] summary::after{content:"–"}
+details p{padding:0 22px 6px;color:var(--soft)}
+</style>
+<section class="band" id="faq">
+  <div class="wrap">
+    <div class="head"><h2>Questions families ask</h2></div>
+    <div id="faqs"></div>
+    <p class="note">Draft answers: confirm each one with Mitchell before launch.</p>
+  </div>
+</section>
+
+<style>
+#contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px)}
+.ways{display:grid;gap:14px;margin-top:24px}
+.way{display:flex;gap:16px;align-items:center;padding:18px 20px;border:1px solid var(--line);border-radius:16px;text-decoration:none;background:var(--card)}
+.way .ic{width:48px;height:48px;border-radius:14px;background:var(--greenbg);display:grid;place-items:center;flex:none}
+.way .ic svg{width:24px;height:24px}
+.way small{display:block;color:var(--soft);font-size:14px}.way b{font-size:18px;overflow-wrap:anywhere}
+form{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,3vw,32px);display:grid;gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+#sent{margin:0;color:var(--green);font-weight:600}
+@media(max-width:820px){#contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Talk with Mitchell</h2>
+      <p style="color:var(--soft);font-size:18px">Tell him a little about your situation. He'll get back to you to talk through options and next steps.</p>
+      <div class="ways">
+        <a class="way" href="tel:+17605937373"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg></span><span><small>Call or text</small><b>(760) 593-7373</b></span></a>
+        <a class="way" href="mailto:MitchellA.HomeHealthCare@gmail.com"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Email</small><b>MitchellA.HomeHealthCare@gmail.com</b></span></a>
+      </div>
+    </div>
+    <form id="f" novalidate>
+      <div class="two">
+        <label for="name">Your name<input id="name" name="name" autocomplete="name" required></label>
+        <label for="phone">Phone<input id="phone" name="phone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label for="email">Email<input id="email" name="email" type="email" autocomplete="email"></label>
+      <label for="need">What do you need help with?
+        <select id="need" name="need">
+          <option>Caregiver / companion care</option><option>Private skilled care</option><option>Move management</option><option>Home safety</option><option>Placement / housing</option><option>Not sure yet</option>
+        </select>
+      </label>
+      <label for="msg">Tell us a little more<textarea id="msg" name="msg" placeholder="Who is the care for, and what's going on?"></textarea></label>
+      <button class="btn go" type="submit">Send to Mitchell</button>
+      <p id="sent" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<style>
+.cta{background:var(--navyd);color:#fff;text-align:center}
+.cta h2{max-width:18em;margin-inline:auto}.cta p{color:#cfdbea;font-size:18px}
+.cta .acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px}
+footer{background:#16243a;color:#c3d0e0;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+footer h3{color:#fff;font-size:17px}footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+footer .wrap.legal{display:block;border-top:1px solid #2a3a52;margin-top:36px;padding-top:18px;font-size:14px}
+</style>
+<section class="band cta">
+  <div class="wrap">
+    <h2>Not sure where to start? That's what the first call is for.</h2>
+    <p>Care at home, a safer house, or a move to somewhere new. Mitchell will help you sort out what comes first.</p>
+    <div class="acts"><a class="btn go" href="tel:+17605937373">Call (760) 593-7373</a><a class="btn ghost" href="#contact" style="color:#fff">Send a message</a></div>
+  </div>
+</section>
+<footer class="band">
+  <div class="wrap">
+    <div><h3>AUM Impact Solutions LLC</h3><p>Care, safety and moving help for older adults and their families.</p></div>
+    <div><h3>Services</h3><ul id="flinks"></ul></div>
+    <div><h3>Contact</h3><ul><li><a href="tel:+17605937373">(760) 593-7373</a></li><li><a href="mailto:MitchellA.HomeHealthCare@gmail.com" style="overflow-wrap:anywhere">MitchellA.HomeHealthCare@gmail.com</a></li></ul></div>
+  </div>
+  <div class="wrap legal">© <span id="yr">2026</span> AUM Impact Solutions LLC</div>
+</footer>
+
+<script>
+{
+const ic={
+ care:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/>',
+ skilled:'<path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6Z"/>',
+ move:'<path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',
+ safety:'<path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/>',
+ place:'<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>'
+};
+const svcs=[
+ {id:'companion-care',i:'care',t:'Caregiver and companion care',d:'Friendly, reliable help at home so your loved one can keep their routines and stay connected.',l:['Help with daily routines and errands','Meals, light housekeeping and outings','Company and conversation']},
+ {id:'skilled-care',i:'skilled',t:'Private skilled care',d:'Hands-on support for people who need more help with health and personal care at home.',l:['Personal care and mobility help','Support after a hospital stay','Care coordinated with the family']},
+ {id:'move-management',i:'move',t:'Move management',d:'A calm, organized move to a smaller home or a senior community, planned from start to finish.',l:['Sorting and downsizing','Packing and coordinating movers','Setting up the new home']},
+ {id:'home-safety',i:'safety',t:'Home safety',d:'A walk-through of the home to spot risks and make it easier to live there safely.',l:['Fall-risk check, room by room','Grab bars, lighting and layout fixes','Recommendations you can act on']},
+ {id:'placement-housing',i:'place',t:'Placement and housing',d:'Help finding the right next home when living alone isn\'t working anymore.',l:['Talk through options and budget','Shortlist and tour communities','Help with the transition']}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('svcs').innerHTML=svcs.map(s=>`<article class="svc" id="${s.id}"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color:var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ic[s.i]}</svg></div><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p><ul>${s.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></article>`).join('')+
+ `<article class="svc more"><h3>And much more</h3><p>Need something not on this list? Ask. Mitchell can usually help or point you to someone who can.</p><a class="btn go" href="#contact">Ask Mitchell</a></article>`;
+document.getElementById('flinks').innerHTML=svcs.map(s=>`<li><a href="#${s.id}">${esc(s.t)}</a></li>`).join('');
+const faqs=[
+ ['Can I combine more than one service?','Yes. Many families need a few things at once, like home safety changes now and a move later. Mitchell coordinates them as one plan.'],
+ ['My parent lives here but I live out of town. Can you still help?','Yes. Mitchell can be the person on the ground and keep you updated by phone, text or email.'],
+ ['How do I know which service we need?','You don\'t have to know. Call and describe what\'s going on, and Mitchell will suggest where to start.'],
+ ['How much does it cost?','It depends on the service and how much help is needed. Mitchell will go over pricing with you before any work starts.']
+];
+document.getElementById('faqs').innerHTML=faqs.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+const f=document.getElementById('f'),out=document.getElementById('sent');
+f.addEventListener('submit',e=>{
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ if(!v('name')){out.textContent='Please add your name.';document.getElementById('name').focus();return}
+ const body=`Name: ${v('name')}\nPhone: ${v('phone')}\nEmail: ${v('email')}\nNeed: ${v('need')}\n\n${v('msg')}`;
+ location.href='mailto:MitchellA.HomeHealthCare@gmail.com?subject='+encodeURIComponent('Website inquiry: '+v('need'))+'&body='+encodeURIComponent(body);
+ out.textContent='Your email app should open with your message ready to send. If it doesn\'t, call (760) 593-7373 or email MitchellA.HomeHealthCare@gmail.com.';
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
